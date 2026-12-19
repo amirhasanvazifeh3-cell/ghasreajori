@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قصر آجری | نمایشگاه تخصصی آجر پلاک نسوز و سنتی در تبریز</title>
+  <meta name="description" content="نمایشگاه تخصصی قصر آجری تبریز - عرضه مستقیم آجر پلاک نسوز شاموتی، انگلیسی، سفید، مشکی منگنز و آجر پلاک‌های سنتی در ابعاد استاندارد معماری.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== PUBLIC STOREFRONT ==================== -->
+  <div id="publicApp">
+    <!-- Top Info Strip -->
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <span id="topBarText"></span>
+        <div class="topbar-phones" id="topBarPhones"></div>
+      </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="#home" class="brand-link" data-nav="home" aria-label="قصر آجری">
+          <img id="headerLogo" class="brand-logo" src="assets/images/logo.png" alt="لوگوی قصر آجری">
+          <div class="brand-text">
+            <strong id="headerBrandName">قصر آجری</strong>
+            <span id="headerBrandSub">نمایشگاه تخصصی آجر نما · تبریز</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="منوی اصلی">
+          <button type="button" class="nav-item active" data-nav="home">نمایشگاه محصولات</button>
+          <button type="button" class="nav-item" data-nav="search">جستجوی محصول</button>
+          <button type="button" class="nav-item" data-nav="compare">گالری مقایسه آجرها</button>
+          <button type="button" class="nav-item" data-nav="catalogs">دانلود کاتالوگ</button>
+          <button type="button" class="nav-item" data-nav="contact">ارتباط با ما</button>
+        </nav>
+
+        <div class="header-tools">
+          <button type="button" class="icon-btn" data-nav="search" title="جستجوی محصول" aria-label="جستجوی محصول">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <span class="hide-xs">جستجو</span>
+          </button>
+
+          <button type="button" class="icon-btn" data-nav="compare" title="گالری مقایسه آجرها" aria-label="گالری مقایسه آجرها">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="14" y="4" width="7" height="16" rx="1"/></svg>
+            <span class="hide-xs">مقایسه</span>
+            <span class="compare-pill" id="headerCompareCount" data-count="0">0</span>
+          </button>
+
+          <button type="button" class="icon-btn menu-trigger" id="openDrawerBtn" aria-label="باز کردن منوی سایت" aria-expanded="false">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            <span>منو</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Half-Page Slide-Over Menu Drawer (منوی نیم‌صفحه سه‌خط) -->
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+      <div class="drawer-head">
+        <div class="brand-link">
+          <img id="drawerLogo" class="brand-logo" src="assets/images/logo.png" alt="قصر آجری">
+          <div class="brand-text">
+            <strong id="drawerBrandName">قصر آجری</strong>
+            <span>نمایشگاه تخصصی · تبریز</span>
+          </div>
+        </div>
+        <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="بستن منو">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <form class="drawer-search" id="drawerSearchForm">
+          <input type="search" id="drawerSearchInput" placeholder="جستجوی نام محصول یا ابعاد (مثلاً شاموتی، ۱۰ در ۶۰)...">
+          <button type="submit" class="btn btn-dark btn-sm">جستجو</button>
+        </form>
+
+        <nav class="drawer-nav" aria-label="منوی کشویی">
+          <button type="button" class="drawer-link active" data-nav="home">
+            <div class="drawer-link-main">
+              <div class="drawer-link-icon">
+                <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+              </div>
+              <div>
+                <strong>صفحه اصلی و محصولات</strong>
+                <small>نمایشگاه آجرهای نسوز و پلاک‌های سنتی</small>
+              </div>
+            </div>
+            <span>←</span>
+          </button>
+
+          <button type="button" class="drawer-link" data-nav="search">
+            <div class="drawer-link-main">
+              <div class="drawer-link-icon">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              </div>
+              <div>
+                <strong>جستجوی محصول</strong>
+                <small>پیدا کردن سریع بر اساس نام دسته، رنگ یا ابعاد</small>
+              </div>
+            </div>
+            <span>←</span>
+          </button>
+
+          <button type="button" class="drawer-link" data-nav="compare">
+            <div class="drawer-link-main">
+              <div class="drawer-link-icon">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="16" rx="1"/><rect x="14" y="4" width="7" height="16" rx="1"/></svg>
+              </div>
+              <div>
+                <strong>گالری مقایسه آجرها</strong>
+                <small>مقایسه کنار هم بافت، نور محیط و مشخصات فنی</small>
+              </div>
+            </div>
+            <span class="compare-pill" id="drawerCompareCount" data-count="0">0</span>
+          </button>
+
+          <button type="button" class="drawer-link" data-nav="catalogs">
+            <div class="drawer-link-main">
+              <div class="drawer-link-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              </div>
+              <div>
+                <strong>دانلود کاتالوگ محصولات</strong>
+                <small>دریافت کاتالوگ کامل و تخصصی دسته‌بندی‌ها</small>
+              </div>
+            </div>
+            <span>←</span>
+          </button>
+
+          <button type="button" class="drawer-link" data-nav="contact">
+            <div class="drawer-link-main">
+              <div class="drawer-link-icon">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>ارتباط با ما</strong>
+                <small>آدرس نمایشگاه قصر آجری و شماره‌های تماس</small>
+              </div>
+            </div>
+            <span>←</span>
+          </button>
+        </nav>
+
+        <div class="drawer-contact-card">
+          <h4>نمایشگاه قصر آجری</h4>
+          <p id="drawerAddress"></p>
+          <div class="drawer-phone-list" id="drawerPhones"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== VIEW 1: HOME & PRODUCTS ==================== -->
+    <main id="view-home" class="page-view active">
+      <!-- Architectural Split Hero -->
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="eyebrow" id="heroEyebrow"></div>
+            <h1 id="heroTitle"></h1>
+            <p class="hero-desc" id="heroSubtitle"></p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-primary" id="scrollProductsBtn">مشاهده نمایشگاه محصولات</button>
+              <button type="button" class="btn btn-dark" data-nav="compare">گالری مقایسه آجرها</button>
+              <button type="button" class="btn btn-outline" data-nav="catalogs">دانلود کاتالوگ</button>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <strong id="metricCategories">۵ گروه</strong>
+                <span>آجر پلاک نسوز و سنتی</span>
+              </div>
+              <div class="metric-item">
+                <strong id="metricProducts">۲۲ نمونه</strong>
+                <span>عکاسی واقعی از بافت آجر</span>
+              </div>
+              <div class="metric-item">
+                <strong>تبریز · قصر آجری</strong>
+                <span>مشاوره و استعلام مستقیم</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <div class="collage-tile tall">
+              <img id="heroImg1" src="assets/images/bricks/shamoti-02.jpg" alt="آجر پلاک نسوز شاموتی">
+              <span class="collage-caption">آجر پلاک نسوز شاموتی</span>
+            </div>
+            <div class="collage-tile">
+              <img id="heroImg2" src="assets/images/bricks/english-02.jpg" alt="آجر پلاک نسوز انگلیسی">
+              <span class="collage-caption">آجر پلاک نسوز انگلیسی</span>
+            </div>
+            <div class="collage-tile">
+              <img id="heroImg3" src="assets/images/bricks/black-01.jpg" alt="آجر پلاک نسوز مشکی">
+              <span class="collage-caption">آجر پلاک نسوز مشکی</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Directory -->
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2>دسته‌بندی تخصصی محصولات</h2>
+              <p class="section-sub">با انتخاب هر گروه، توضیحات فنی، ابعاد قابل عرضه و نمونه‌های واقعی آن نمایش داده می‌شود.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" data-nav="catalogs">مشاهده و دانلود کاتالوگ‌ها</button>
+          </div>
+          <div class="cat-grid" id="categoryDirectory"></div>
+        </div>
+      </section>
+
+      <!-- Main Products Showcase -->
+      <section class="section section-white" id="productsSection">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2>نمایشگاه محصولات قصر آجری</h2>
+              <p class="section-sub" id="productsCountLabel"></p>
+            </div>
+            <button type="button" class="btn btn-dark btn-sm" data-nav="compare">رفتن به گالری مقایسه</button>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-tabs" id="productFilterTabs"></div>
+            <div class="inline-search">
+              <input type="search" id="homeProductSearch" placeholder="فیلتر سریع محصولات یا ابعاد...">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            </div>
+          </div>
+
+          <div id="activeCategoryBanner"></div>
+          <div class="products-grid" id="homeProductsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Architectural Showcase & About -->
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <h2 id="aboutTitle"></h2>
+              <p class="section-sub" id="aboutText"></p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-nav="contact">دریافت مشاوره و استعلام قیمت</button>
+          </div>
+          <div class="showcase-grid" id="showcaseGrid"></div>
+        </div>
+      </section>
+
+      <!-- Quick Quote & Inquiry Section -->
+      <section class="section section-white" id="homeQuoteSection">
+        <div class="wrap contact-grid">
+          <div class="contact-card">
+            <div class="eyebrow">استعلام قیمت مستقیم</div>
+            <h2 style="margin:0 0 10px;color:var(--teal-deep);">نیاز به مشاوره انتخاب آجر و قیمت روز دارید؟</h2>
+            <p class="section-sub">نوع آجر، ابعاد مدنظر و متراژ تقریبی پروژه خود را ارسال کنید یا مستقیماً با شماره‌های نمایشگاه قصر آجری تماس بگیرید.</p>
+            <div class="contact-info-list" id="homeContactSummary"></div>
+          </div>
+
+          <div class="form-card">
+            <h3 style="margin:0 0 16px;color:var(--teal-deep);">فرم درخواست استعلام قیمت</h3>
+            <form id="homeQuoteForm" novalidate>
+              <input type="text" name="website_hp" class="hp-field" tabindex="-1" autocomplete="off">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="hqName">نام و نام خانوادگی *</label>
+                  <input id="hqName" name="name" required maxlength="100" placeholder="مثلاً مهندس رضایی">
+                </div>
+                <div class="field-group">
+                  <label for="hqPhone">شماره تماس *</label>
+                  <input id="hqPhone" name="phone" required maxlength="20" dir="ltr" placeholder="09xxxxxxxxx">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="hqCategory">دسته‌بندی محصول</label>
+                  <select id="hqCategory" name="category"></select>
+                </div>
+                <div class="field-group">
+                  <label for="hqDim">ابعاد موردنظر</label>
+                  <select id="hqDim" name="dimension"></select>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="hqArea">متراژ تقریبی</label>
+                  <input id="hqArea" name="area" maxlength="60" placeholder="مثلاً ۱۵۰ متر مربع">
+                </div>
+                <div class="field-group">
+                  <label for="hqCity">شهر پروژه</label>
+                  <input id="hqCity" name="city" maxlength="60" placeholder="مثلاً تبریز">
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="hqNote">توضیحات تکمیلی</label>
+                <textarea id="hqNote" name="note" maxlength="500" placeholder="طیف رنگی، نوع نما (بیرونی یا داخلی) یا زمان تحویل..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">ثبت درخواست استعلام قیمت</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== VIEW 2: DEDICATED SEARCH PAGE ==================== -->
+    <section id="view-search" class="page-view">
+      <div class="page-banner">
+        <div class="wrap">
+          <h1>جستجوی محصول در نمایشگاه قصر آجری</h1>
+          <p>نام دسته، رنگ، متریال یا ابعاد موردنظر خود را وارد کنید تا تمام محصولات و مشخصات مرتبط فوری نمایش داده شوند.</p>
+        </div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <div class="search-hero-box">
+            <div class="search-input-lg">
+              <input type="search" id="pageSearchInput" placeholder="نام محصول را وارد کنید (مثلاً: شاموتی، انگلیسی، سفید چیلیکی، منگنز، سنتی، ۱۰ در ۶۰)...">
+              <button type="button" class="btn btn-outline" id="clearPageSearchBtn">پاک کردن</button>
+            </div>
+            <div class="quick-tags">
+              <span style="font-size:0.8rem;color:var(--muted);">جستجوهای پرتکرار:</span>
+              <button type="button" class="quick-tag" data-quick-search="شاموتی">آجر پلاک نسوز شاموتی</button>
+              <button type="button" class="quick-tag" data-quick-search="انگلیسی">آجر پلاک نسوز انگلیسی</button>
+              <button type="button" class="quick-tag" data-quick-search="سفید">آجر پلاک نسوز سفید</button>
+              <button type="button" class="quick-tag" data-quick-search="مشکی">آجر پلاک نسوز مشکی</button>
+              <button type="button" class="quick-tag" data-quick-search="سنتی">آجر پلاک‌های سنتی</button>
+              <button type="button" class="quick-tag" data-quick-search="۱۰ در ۶۰">ابعاد ۱۰ در ۶۰</button>
+              <button type="button" class="quick-tag" data-quick-search="منگنز">منگنز</button>
+            </div>
+          </div>
+
+          <div class="section-head" style="margin-bottom:18px;">
+            <div>
+              <h2 id="searchResultsTitle">نتایج جستجو</h2>
+              <p class="section-sub" id="searchResultsCount"></p>
+            </div>
+          </div>
+          <div class="products-grid" id="searchResultsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: BRICK COMPARISON GALLERY ==================== -->
+    <section id="view-compare" class="page-view">
+      <div class="page-banner">
+        <div class="wrap">
+          <h1>گالری مقایسه آجرها</h1>
+          <p>حداکثر سه نمونه آجر را در کنار هم قرار دهید، رنگ و بافت آن‌ها را تحت شرایط نوری مختلف بررسی کنید و مشخصات و ابعاد هرکدام را مقایسه نمایید.</p>
+        </div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <div class="compare-toolbar">
+            <div class="compare-controls">
+              <span style="font-size:0.85rem;font-weight:700;color:var(--teal-deep);">شبیه‌سازی نور محیط:</span>
+              <button type="button" class="btn btn-sm btn-dark" data-light="day">نور روز طبیعی</button>
+              <button type="button" class="btn btn-sm btn-outline" data-light="warm">آفتاب عصر</button>
+              <button type="button" class="btn btn-sm btn-outline" data-light="shade">سایه و هوای ابری</button>
+            </div>
+            <div class="compare-controls">
+              <button type="button" class="btn btn-sm btn-primary" id="openPickerBtn">انتخاب / تغییر آجرها +</button>
+              <button type="button" class="btn btn-sm btn-outline" id="resetCompareBtn">پاک کردن لیست</button>
+            </div>
+          </div>
+
+          <div class="compare-slots" id="compareSlotsGrid"></div>
+
+          <div class="split-compare-box" id="splitCompareBox" style="display:none;">
+            <div class="section-head" style="margin-bottom:8px;">
+              <div>
+                <h2 style="font-size:1.15rem;">مقایسه اسلایدری بافت (آجر اول و دوم)</h2>
+                <p class="section-sub">اسلایدر زیر را جابه‌جا کنید تا کنتراست بافت دو آجر انتخابی را دقیق‌تر ببینید.</p>
+              </div>
+            </div>
+            <div class="split-stage" id="splitStage">
+              <img id="splitImgA" alt="آجر اول">
+              <div class="split-top-layer" id="splitTopLayer">
+                <img id="splitImgB" alt="آجر دوم">
+              </div>
+              <div class="split-divider" id="splitDivider"></div>
+            </div>
+            <input type="range" min="0" max="100" value="50" class="split-range" id="splitRange" aria-label="جابه‌جایی خط مقایسه">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: CATALOG DOWNLOADS ==================== -->
+    <section id="view-catalogs" class="page-view">
+      <div class="page-banner">
+        <div class="wrap">
+          <h1>دانلود کاتالوگ محصولات قصر آجری</h1>
+          <p>کاتالوگ‌های فنی، طیف‌های رنگی و جدول ابعاد آجرهای نسوز و سنتی قصر آجری را به‌صورت مستقیم دریافت نمایید.</p>
+        </div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <div class="catalogs-grid" id="catalogsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: CONTACT US ==================== -->
+    <section id="view-contact" class="page-view">
+      <div class="page-banner">
+        <div class="wrap">
+          <h1>ارتباط با ما و نشانی نمایشگاه</h1>
+          <p>برای بازدید حضوری از نمونه‌های واقعی، دریافت مشاوره تخصصی نما و استعلام قیمت روز با نمایشگاه قصر آجری در ارتباط باشید.</p>
+        </div>
+      </div>
+      <div class="section">
+        <div class="wrap contact-grid">
+          <div class="contact-card">
+            <h2 style="margin:0 0 8px;color:var(--teal-deep);">اطلاعات نمایشگاه قصر آجری</h2>
+            <p class="section-sub">پاسخ‌گویی مستقیم در ساعات کاری و امکان هماهنگی ارسال به سراسر کشور.</p>
+            <div class="contact-info-list" id="contactPageDetails"></div>
+          </div>
+
+          <div class="form-card">
+            <h3 style="margin:0 0 16px;color:var(--teal-deep);">ارسال درخواست تماس و استعلام قیمت</h3>
+            <form id="contactQuoteForm" novalidate>
+              <input type="text" name="website_hp" class="hp-field" tabindex="-1" autocomplete="off">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="cqName">نام و نام خانوادگی *</label>
+                  <input id="cqName" name="name" required maxlength="100" placeholder="نام شما">
+                </div>
+                <div class="field-group">
+                  <label for="cqPhone">شماره تماس *</label>
+                  <input id="cqPhone" name="phone" required maxlength="20" dir="ltr" placeholder="09xxxxxxxxx">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="cqCategory">محصول موردنظر</label>
+                  <select id="cqCategory" name="category"></select>
+                </div>
+                <div class="field-group">
+                  <label for="cqDim">ابعاد موردنظر</label>
+                  <select id="cqDim" name="dimension"></select>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="cqArea">متراژ یا تعداد تقریبی</label>
+                  <input id="cqArea" name="area" maxlength="60" placeholder="مثلاً ۲۰۰ متر مربع">
+                </div>
+                <div class="field-group">
+                  <label for="cqCity">شهر پروژه</label>
+                  <input id="cqCity" name="city" maxlength="60" placeholder="تبریز">
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="cqNote">پیام یا توضیحات پروژه</label>
+                <textarea id="cqNote" name="note" maxlength="500" placeholder="جزئیات پروژه خود را بنویسید..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">ثبت و ارسال درخواست</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER (No Admin Link Visible) ==================== -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <img id="footerLogo" src="assets/images/logo.png" alt="قصر آجری">
+              <div>
+                <strong id="footerBrandName">قصر آجری</strong>
+                <span>BRICK PALACE · تبریز</span>
+              </div>
+            </div>
+            <p style="font-size:0.86rem;color:#c3dce0;margin:0;" id="footerAboutShort"></p>
+          </div>
+
+          <div class="footer-col">
+            <h4>دسترسی سریع</h4>
+            <ul class="footer-links">
+              <li><button type="button" data-nav="home">صفحه اصلی و محصولات</button></li>
+              <li><button type="button" data-nav="search">جستجوی محصول</button></li>
+              <li><button type="button" data-nav="compare">گالری مقایسه آجرها</button></li>
+              <li><button type="button" data-nav="catalogs">دانلود کاتالوگ محصولات</button></li>
+              <li><button type="button" data-nav="contact">ارتباط با ما</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>نشانی و تماس نمایشگاه</h4>
+            <p style="font-size:0.85rem;color:#d6e9ec;margin:0 0 12px;" id="footerAddress"></p>
+            <div class="drawer-phone-list" id="footerPhones"></div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span class="copyright-tap" id="footerCopyright"></span>
+          <span>طراحی و استاندارد معماری قصر آجری</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== MODALS (PUBLIC) ==================== -->
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productDetailModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="detailModalTitle"></h3>
+        <button type="button" class="drawer-close" data-close-modal="productDetailModal" aria-label="بستن">×</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Brick Picker Modal for Comparison -->
+  <div class="modal-overlay" id="comparePickerModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>انتخاب آجر برای گالری مقایسه (حداکثر ۳ مورد)</h3>
+        <button type="button" class="drawer-close" data-close-modal="comparePickerModal" aria-label="بستن">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="filter-tabs" id="pickerCatTabs" style="margin-bottom:12px;"></div>
+        <div class="picker-grid" id="pickerGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HIDDEN SECURE ADMIN PORTAL ==================== -->
+  <div id="adminApp" class="admin-shell" aria-hidden="true">
+    <!-- Login Screen -->
+    <div id="adminLoginScreen" class="wrap" style="padding:20px;">
+      <div class="login-box">
+        <div style="text-align:center;margin-bottom:20px;">
+          <img id="loginLogo" src="assets/images/logo.png" alt="قصر آجری" style="width:72px;height:72px;margin:0 auto 10px;">
+          <h2 style="margin:0 0 4px;color:var(--teal-deep);">ورود امن مدیریت قصر آجری</h2>
+          <p class="section-sub">احراز هویت رمزنگاری‌شده (PBKDF2-SHA256) با محافظت قفل خودکار</p>
+        </div>
+
+        <div id="lockoutBanner" class="security-notice" style="display:none;background:#fdeceb;border-color:#e9b3ae;color:#8e2217;"></div>
+
+        <form id="adminLoginForm" autocomplete="off">
+          <div class="field-group">
+            <label for="loginUser">نام کاربری</label>
+            <input id="loginUser" required autocomplete="username" dir="ltr">
+          </div>
+          <div class="field-group">
+            <label for="loginPass">رمز عبور</label>
+            <input id="loginPass" type="password" required autocomplete="current-password" dir="ltr">
+          </div>
+          <button type="submit" class="btn btn-dark" style="width:100%;margin-top:6px;">ورود به پنل مدیریت</button>
+          <button type="button" class="btn btn-outline" id="exitLoginBtn" style="width:100%;margin-top:10px;">بازگشت به سایت</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Authenticated Admin Workspace -->
+    <div id="adminWorkspace" style="display:none;">
+      <div class="admin-topbar">
+        <div class="wrap admin-topbar-in">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img id="adminBarLogo" src="assets/images/logo.png" alt="" style="width:40px;height:40px;border-radius:50%;">
+            <div>
+              <strong style="display:block;font-size:1rem;">پنل مدیریت اختصاصی قصر آجری</strong>
+              <small style="color:#a4dde5;" id="adminSessionInfo">نشست امن فعال</small>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm btn-primary" id="exportPublishJsonBtn">خروجی انتشار کلادفلر (site-data.json)</button>
+            <button type="button" class="btn btn-sm btn-outline" id="returnToSiteBtn" style="color:#fff;border-color:rgba(255,255,255,0.35);background:transparent;">مشاهده سایت</button>
+            <button type="button" class="btn btn-sm btn-danger" id="adminLogoutBtn">خروج امن</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap admin-layout">
+        <aside class="admin-sidebar">
+          <button type="button" class="admin-tab-btn active" data-admin-tab="dash">داشبورد و آمار</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="products">مدیریت محصولات و عکس‌ها</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="categories">مدیریت دسته‌بندی‌ها و ابعاد</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="catalogs">مدیریت و آپلود کاتالوگ‌ها</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="appearance">لوگو، تصاویر و متون بخش‌ها</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="contact">آدرس و شماره‌های تماس</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="quotes">درخواست‌های استعلام <span class="compare-pill" id="adminNewQuotesBadge" data-count="0">0</span></button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="security">امنیت، رمز عبور و بکاپ</button>
+        </aside>
+
+        <div class="admin-main">
+          <!-- Tab 1: Dashboard -->
+          <div class="admin-panel active" id="admin-tab-dash">
+            <div class="stats-row">
+              <div class="stat-box"><span>محصولات فعال</span><strong id="stProducts">0</strong></div>
+              <div class="stat-box"><span>دسته‌بندی‌ها</span><strong id="stCategories">0</strong></div>
+              <div class="stat-box"><span>کاتالوگ‌ها</span><strong id="stCatalogs">0</strong></div>
+              <div class="stat-box"><span>درخواست‌های جدید</span><strong id="stNewQuotes">0</strong></div>
+            </div>
+            <div class="admin-card">
+              <h3>آخرین درخواست‌های مشتریان</h3>
+              <div id="dashRecentQuotes"></div>
+            </div>
+            <div class="admin-card">
+              <h3>آخرین رویدادهای امنیتی و تغییرات</h3>
+              <div id="dashAuditList"></div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Products -->
+          <div class="admin-panel" id="admin-tab-products">
+            <div class="admin-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <h3 style="margin:0;">لیست کامل محصولات (آجرها)</h3>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <select id="adminProdCatFilter" style="padding:8px 12px;border:1px solid var(--line-strong);border-radius:6px;"></select>
+                  <button type="button" class="btn btn-primary btn-sm" id="addProductBtn">افزودن محصول جدید +</button>
+                </div>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>تصویر</th>
+                      <th>عنوان نمایشی (دسته‌بندی)</th>
+                      <th>وضعیت</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminProductsTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Categories -->
+          <div class="admin-panel" id="admin-tab-categories">
+            <div class="admin-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <h3 style="margin:0;">مدیریت دسته‌بندی‌ها، توضیحات و ابعاد</h3>
+                <button type="button" class="btn btn-primary btn-sm" id="addCategoryBtn">افزودن دسته‌بندی جدید +</button>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>کاور</th>
+                      <th>نام دسته‌بندی</th>
+                      <th>طیف رنگی</th>
+                      <th>ابعاد</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminCategoriesTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Catalogs -->
+          <div class="admin-panel" id="admin-tab-catalogs">
+            <div class="admin-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <h3 style="margin:0;">مدیریت کاتالوگ‌های قابل دانلود</h3>
+                <button type="button" class="btn btn-primary btn-sm" id="addCatalogBtn">آپلود / افزودن کاتالوگ جدید +</button>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>عنوان کاتالوگ</th>
+                      <th>دسته‌بندی</th>
+                      <th>نوع فایل</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminCatalogsTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Appearance & All Site Images/Texts -->
+          <div class="admin-panel" id="admin-tab-appearance">
+            <form id="appearanceForm" class="admin-card">
+              <h3>ویرایش لوگو، تصاویر و متون تمامی بخش‌های سایت</h3>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>نام برند فارسی</label>
+                  <input id="apBrandName" required>
+                </div>
+                <div class="field-group">
+                  <label>زیرعنوان نمایشگاه</label>
+                  <input id="apShowroomName" required>
+                </div>
+              </div>
+              <div class="field-group">
+                <label>آپلود لوگوی جدید (PNG/JPG - حداکثر ۲ مگابایت)</label>
+                <input type="file" id="apLogoUpload" accept="image/png,image/jpeg,image/webp">
+              </div>
+              <div class="field-group">
+                <label>متن نوار اعلان بالای سایت</label>
+                <input id="apTopBar">
+              </div>
+              <div class="field-group">
+                <label>عنوان کوچک بالای بنر اصلی (Eyebrow)</label>
+                <input id="apHeroEyebrow">
+              </div>
+              <div class="field-group">
+                <label>تیتر اصلی صفحه اول (Hero Title)</label>
+                <input id="apHeroTitle">
+              </div>
+              <div class="field-group">
+                <label>توضیحات زیر تیتر اصلی</label>
+                <textarea id="apHeroSubtitle"></textarea>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>تصویر اصلی اول بنر (آپلود یا مسیر)</label>
+                  <input id="apHeroImg1">
+                  <input type="file" class="hero-img-upload" data-target="apHeroImg1" accept="image/*" style="margin-top:6px;">
+                </div>
+                <div class="field-group">
+                  <label>تصویر دوم بنر</label>
+                  <input id="apHeroImg2">
+                  <input type="file" class="hero-img-upload" data-target="apHeroImg2" accept="image/*" style="margin-top:6px;">
+                </div>
+              </div>
+              <div class="field-group">
+                <label>تصویر سوم بنر</label>
+                <input id="apHeroImg3">
+                <input type="file" class="hero-img-upload" data-target="apHeroImg3" accept="image/*" style="margin-top:6px;">
+              </div>
+              <div class="field-group">
+                <label>تیتر بخش معرفی (درباره ما)</label>
+                <input id="apAboutTitle">
+              </div>
+              <div class="field-group">
+                <label>متن بخش معرفی</label>
+                <textarea id="apAboutText"></textarea>
+              </div>
+              <div class="field-group">
+                <label>متن کپی‌رایت فوتر</label>
+                <input id="apFooterNote">
+              </div>
+              <button type="submit" class="btn btn-primary">ذخیره تغییرات ظاهری و متون</button>
+            </form>
+
+            <div class="admin-card">
+              <h3>تصاویر و متون ۳ کارت کاربرد معماری (بخش میانی صفحه اول)</h3>
+              <div id="showcaseEditList"></div>
+              <button type="button" class="btn btn-dark" id="saveShowcaseCardsBtn" style="margin-top:12px;">ذخیره کارت‌های کاربرد معماری</button>
+            </div>
+          </div>
+
+          <!-- Tab 6: Contact Info -->
+          <div class="admin-panel" id="admin-tab-contact">
+            <form id="contactSettingsForm" class="admin-card">
+              <h3>ویرایش آدرس و شماره‌های ارتباط با ما</h3>
+              <div class="field-group">
+                <label>نشانی کامل نمایشگاه</label>
+                <textarea id="ctAddress" required></textarea>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>ساعات پاسخ‌گویی</label>
+                  <input id="ctHours">
+                </div>
+                <div class="field-group">
+                  <label>لینک نقشه (گوگل مپ / نشان / بلد)</label>
+                  <input id="ctMapUrl" dir="ltr">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>لینک واتساپ</label>
+                  <input id="ctWhatsapp" dir="ltr">
+                </div>
+                <div class="field-group">
+                  <label>لینک اینستاگرام (اختیاری)</label>
+                  <input id="ctInstagram" dir="ltr">
+                </div>
+              </div>
+              <div class="field-group">
+                <label>لینک تلگرام (اختیاری)</label>
+                <input id="ctTelegram" dir="ltr">
+              </div>
+              <div style="margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center;">
+                <strong style="color:var(--teal-deep);">شماره‌های تماس نمایشگاه</strong>
+                <button type="button" class="btn btn-outline btn-sm" id="addPhoneRowBtn">افزودن شماره جدید +</button>
+              </div>
+              <div id="adminPhonesList"></div>
+              <button type="submit" class="btn btn-primary" style="margin-top:16px;">ذخیره اطلاعات تماس</button>
+            </form>
+          </div>
+
+          <!-- Tab 7: Customer Quotes -->
+          <div class="admin-panel" id="admin-tab-quotes">
+            <div class="admin-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <h3 style="margin:0;">درخواست‌های استعلام قیمت مشتریان</h3>
+                <button type="button" class="btn btn-outline btn-sm" id="exportQuotesCsvBtn">خروجی اکسل (CSV)</button>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>مشتری / شهر</th>
+                      <th>شماره تماس</th>
+                      <th>محصول و ابعاد</th>
+                      <th>متراژ / توضیح</th>
+                      <th>وضعیت</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminQuotesTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 8: Security, Credentials & Backup -->
+          <div class="admin-panel" id="admin-tab-security">
+            <form id="changeCredsForm" class="admin-card">
+              <h3>تغییر نام کاربری و رمز عبور مدیریت (رمزنگاری PBKDF2-SHA256)</h3>
+              <div class="security-notice">
+                رمز عبور جدید هرگز به‌صورت متن ساده ذخیره نمی‌شود و بلافاصله با نمک تصادفی جدید و ۱۲۰٬۰۰۰ دور PBKDF2-SHA256 هش می‌گردد.
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>نام کاربری جدید</label>
+                  <input id="secNewUser" required dir="ltr">
+                </div>
+                <div class="field-group">
+                  <label>آدرس مخفی پنل (هش بعد از #)</label>
+                  <input id="secSecretRoute" required dir="ltr">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="field-group">
+                  <label>رمز عبور فعلی (برای تأیید)</label>
+                  <input id="secCurrentPass" type="password" required dir="ltr">
+                </div>
+                <div class="field-group">
+                  <label>رمز عبور جدید (حداقل ۱۰ کاراکتر ترکیبی)</label>
+                  <input id="secNewPass" type="password" required minlength="10" dir="ltr">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-dark">بروزرسانی ایمن نام کاربری و رمز عبور</button>
+            </form>
+
+            <div class="admin-card">
+              <h3>انتشار روی Cloudflare Pages و پشتیبان‌گیری کامل</h3>
+              <p class="section-sub" style="margin-bottom:14px;">
+                در حالت میزبانی استاتیک کلادفلر، پس از اعمال تغییرات در پنل مدیریت، روی «خروجی فایل site-data.json» بزنید و آن را جایگزین فایل <code>data/site-data.json</code> در گیت‌هاب کنید تا تغییرات برای همه بازدیدکنندگان منتشر شود. (در صورت اتصال D1/R2 کلادفلر، تغییرات به‌صورت آنی و ابری ذخیره می‌شوند.)
+              </p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary btn-sm" id="backupExportBtn">دانلود فایل کامل site-data.json</button>
+                <label class="btn btn-outline btn-sm" style="margin:0;">
+                  بازیابی از فایل JSON
+                  <input type="file" id="backupImportInput" accept="application/json" style="display:none;">
+                </label>
+                <button type="button" class="btn btn-danger btn-sm" id="resetFactoryBtn">بازگردانی به اطلاعات پیش‌فرض</button>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <h3>گزارش امنیتی و فعالیت‌ها (Audit Log)</h3>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead><tr><th>زمان</th><th>رویداد</th><th>کاربر</th></tr></thead>
+                  <tbody id="fullAuditTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ADMIN CRUD MODALS ==================== -->
+  <!-- Product Editor Modal -->
+  <div class="modal-overlay" id="adminProductModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="apModalTitle">افزودن / ویرایش محصول</h3>
+        <button type="button" class="drawer-close" data-close-modal="adminProductModal">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="adminProductForm">
+          <input type="hidden" id="editProdId">
+          <div class="form-grid">
+            <div class="field-group">
+              <label>دسته‌بندی محصول *</label>
+              <select id="editProdCat" required></select>
+            </div>
+            <div class="field-group">
+              <label>وضعیت نمایش</label>
+              <select id="editProdActive">
+                <option value="true">فعال (نمایش در سایت)</option>
+                <option value="false">غیرفعال (مخفی)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label>عنوان نمایشی زیر عکس (پیش‌فرض: فقط نام دسته‌بندی بدون کد)</label>
+            <input id="editProdTitle" required>
+          </div>
+          <div class="field-group">
+            <label>توضیحات تخصصی</label>
+            <textarea id="editProdDesc"></textarea>
+          </div>
+          <div class="field-group">
+            <label>ابعاد قابل عرضه (با ویرگول فارسی «،» جدا کنید)</label>
+            <input id="editProdDims">
+          </div>
+          <div class="field-group">
+            <label>آپلود مستقیم تصویر جدید (JPG / PNG / WebP - حداکثر ۵ مگابایت)</label>
+            <input type="file" id="editProdFile" accept="image/jpeg,image/png,image/webp">
+          </div>
+          <div class="field-group">
+            <label>یا مسیر / لینک تصویر</label>
+            <input id="editProdImgUrl" dir="ltr" placeholder="assets/images/bricks/...">
+          </div>
+          <div id="editProdPreviewWrap" style="margin-bottom:14px;display:none;">
+            <img id="editProdPreview" alt="پیش‌نمایش" style="max-height:160px;border-radius:8px;border:1px solid var(--line);">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">ذخیره محصول</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category Editor Modal -->
+  <div class="modal-overlay" id="adminCategoryModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="acModalTitle">ویرایش دسته‌بندی</h3>
+        <button type="button" class="drawer-close" data-close-modal="adminCategoryModal">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="adminCategoryForm">
+          <input type="hidden" id="editCatId">
+          <div class="form-grid">
+            <div class="field-group">
+              <label>نام کامل دسته‌بندی *</label>
+              <input id="editCatName" required>
+            </div>
+            <div class="field-group">
+              <label>طیف رنگی (خلاصه)</label>
+              <input id="editCatRange" placeholder="مثلاً ۷ طیف رنگی">
+            </div>
+          </div>
+          <div class="field-group">
+            <label>توضیحات رسمی دسته‌بندی *</label>
+            <textarea id="editCatDesc" required></textarea>
+          </div>
+          <div class="field-group">
+            <label>ابعاد استاندارد (با «،» جدا کنید)</label>
+            <input id="editCatDims" required>
+          </div>
+          <div class="field-group">
+            <label>تصویر کاور دسته‌بندی (آپلود یا مسیر)</label>
+            <input id="editCatCover" dir="ltr">
+            <input type="file" id="editCatCoverFile" accept="image/*" style="margin-top:6px;">
+          </div>
+          <div class="field-group">
+            <label style="display:flex;align-items:center;gap:8px;font-weight:500;">
+              <input type="checkbox" id="syncCatToProducts" checked style="width:auto;">
+              بروزرسانی خودکار عنوان، توضیحات و ابعاد تمام محصولات این دسته
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">ذخیره دسته‌بندی</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalog Editor / Upload Modal -->
+  <div class="modal-overlay" id="adminCatalogModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="catlgModalTitle">افزودن / آپلود کاتالوگ جدید</h3>
+        <button type="button" class="drawer-close" data-close-modal="adminCatalogModal">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="adminCatalogForm">
+          <input type="hidden" id="editCatlgId">
+          <div class="field-group">
+            <label>عنوان کاتالوگ *</label>
+            <input id="editCatlgTitle" required placeholder="مثلاً کاتالوگ ۱۴۰۵ آجر پلاک نسوز شاموتی">
+          </div>
+          <div class="field-group">
+            <label>دسته‌بندی مرتبط</label>
+            <select id="editCatlgCat"></select>
+          </div>
+          <div class="field-group">
+            <label>توضیحات کاتالوگ</label>
+            <textarea id="editCatlgDesc"></textarea>
+          </div>
+          <div class="field-group">
+            <label>آپلود فایل کاتالوگ (PDF یا تصویر - حداکثر ۱۵ مگابایت)</label>
+            <input type="file" id="editCatlgFile" accept="application/pdf,image/jpeg,image/png,image/webp">
+          </div>
+          <div class="field-group">
+            <label>یا لینک مستقیم فایل کاتالوگ (اختیاری)</label>
+            <input id="editCatlgUrl" dir="ltr" placeholder="https://... یا assets/catalogs/...">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">ذخیره کاتالوگ</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/default-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

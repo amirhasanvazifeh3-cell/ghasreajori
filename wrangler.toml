@@ -1,0 +1,17 @@
+name = "ghasre-ajori"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+# برای فعال‌سازی همگام‌سازی زنده پنل مدیریت برای همه بازدیدکنندگان روی Cloudflare Pages:
+# 1. در داشبورد کلادفلر یک D1 Database بسازید و database_id را اینجا بگذارید.
+# 2. یک R2 Bucket برای ذخیره فایل‌های عکس و کاتالوگ PDF بسازید.
+# 3. متغیرهای محیطی ADMIN_USER، ADMIN_PASS_HASH، ADMIN_SALT و SESSION_SECRET را در Settings > Environment Variables ثبت کنید.
+
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "ghasre_ajori_db"
+# database_id = "YOUR_D1_DATABASE_ID"
+
+# [[r2_buckets]]
+# binding = "MEDIA"
+# bucket_name = "ghasre-ajori-media"
